@@ -1,0 +1,19 @@
+local:
+  embedding_model:
+    model_name: "Qwen/Qwen3-Embedding-0.6B"
+  llm:
+    repo_id: "unsloth/Llama-3.2-3B-Instruct-GGUF"
+    model_name: "Llama-3.2-3B-Instruct-Q8_0.gguf"
+
+
+production:
+  embedding_model:
+    google:
+      provider: "GOOGLE"
+      model_name: "gemini-embedding-001"
+  llm:
+    google:
+      provider: "GOOGLE"
+      model_name: "gemini-2.0-flash"
+      temperature: 0.1
+      max_output_tokens: 2048
